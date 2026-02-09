@@ -1,0 +1,9 @@
+backend:
+  image: todo-backend:latest
+  port: 8000
+  replicas: 2
+
+frontend:
+  image: todo-frontend:latest
+  port: 3000
+  replicas: 1
